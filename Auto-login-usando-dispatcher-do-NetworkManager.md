@@ -1,9 +1,3 @@
-1. Crie um arquivo novo no diretório /etc/NetworkManager/dispatcher.d
-
-```sh
-touch 
-```
-
 1. Consiga o UUID da rede:
 
 ```sh
